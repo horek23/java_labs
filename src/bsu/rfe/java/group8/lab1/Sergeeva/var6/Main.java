@@ -31,6 +31,8 @@ public class Main {
             else
                 break;
 
+        System.out.println("Сыров в завтраке " + Food.quantityFood(breakfast, new Cheese()));
+
         System.out.println("Всего хорошего!");
     }
 }

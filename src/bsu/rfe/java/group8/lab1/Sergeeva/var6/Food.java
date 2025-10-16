@@ -26,5 +26,14 @@ public abstract class Food implements IConsumable {
         this.name = name;
     }
 
+    public static int quantityFood(Food[] breakfast, Food nameProduct) {
+        int n = 0;
+        for (Food i : breakfast) {
+            if (i != null && i.equals(nameProduct)) {
+                n++;
+            }
+        }
+        return n;
+    }
 }
 
