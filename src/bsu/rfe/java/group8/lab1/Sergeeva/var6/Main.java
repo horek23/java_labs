@@ -1,4 +1,5 @@
 package bsu.rfe.java.group8.lab1.Sergeeva.var6;
+import java.util.Scanner;
 
 public class Main {
 
@@ -12,11 +13,14 @@ public class Main {
 
             String[] parts = arg.split("/");
 
-            if (parts[0].equals("Cheese")) {
+            if (parts[0].equals("Сыр")) {
                 breakfast[quantity_food] = new Cheese();
             } else
-            if (parts[0].equals("Apple")) {
+            if (parts[0].equals("Яблоко")) {
                 breakfast[quantity_food] = new Apple(parts[1]);
+            } else
+            if (parts[0].equals("Кофе")) {
+                breakfast[quantity_food] = new Coffee(parts[1]);
             }
             quantity_food++;
         }
